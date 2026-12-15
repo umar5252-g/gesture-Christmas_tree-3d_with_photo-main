@@ -29,10 +29,6 @@ Not a static web greeting card, but a living tree made of **thousands of particl
 - **One-click export** — hit `Save Image` for a titled, high-resolution PNG that's ready to share.
 - **Restrained palette** — midnight blue and champagne gold, nothing else.
 
-<img width="2557" height="1291" alt="image" src="https://github.com/user-attachments/assets/d7d31b4c-bf4d-49b2-b922-79813bbddba5" />
-
-<img width="2559" height="1294" alt="image" src="https://github.com/user-attachments/assets/d7e4e982-3042-449d-8898-105048aeac1d" />
-
 ## 🎮 Controls
 
 ### 🖐️ Gestures
