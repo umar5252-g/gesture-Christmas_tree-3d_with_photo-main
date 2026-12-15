@@ -1,8 +1,3 @@
-# Static site with no build step; publish the repository directly to GitHub Pages.
-#
-# Setup: in repository Settings → Pages → Build and deployment, choose "GitHub Actions".
-# Each push to main will automatically deploy to:
-# https://timo8848.github.io/gesture-Christmas_tree-3d_with_photo/
 name: Deploy to GitHub Pages
 
 on:
@@ -15,7 +10,6 @@ permissions:
   pages: write
   id-token: write
 
-# Run only one deployment at a time without cancelling the one already in progress.
 concurrency:
   group: pages
   cancel-in-progress: false
