@@ -4,9 +4,6 @@
 
 **Wave your hand and transform a Christmas tree made of thousands of particles into a nebula.**
 
-[**▶ Live Demo**](https://timo8848.github.io/gesture-Christmas_tree-3d_with_photo/)
-
-![Live Demo](https://img.shields.io/badge/demo-live-d4af37?style=flat-square)
 ![Three.js](https://img.shields.io/badge/three.js-r160-000000?style=flat-square&logo=three.js&logoColor=white)
 ![MediaPipe](https://img.shields.io/badge/MediaPipe-hand%20tracking-00897b?style=flat-square)
 ![License](https://img.shields.io/badge/license-MIT-blue?style=flat-square)
@@ -63,8 +60,8 @@ You can copy `images/manifest.example.json` and edit it. The `images/` directory
 Do not open `index.html` directly with `file://`. ES Modules and webcam access require a local web server.
 
 ```bash
-git clone https://github.com/Timo8848/gesture-Christmas_tree-3d_with_photo.git
-cd gesture-Christmas_tree-3d_with_photo
+git clone https://github.com/umar5252-g/gesture-Christmas_tree-3d_with_photo-main.git
+cd gesture-Christmas_tree-3d_with_photo-main
 python3 -m http.server 8000
 ```
 
@@ -112,4 +109,4 @@ MIT — see [LICENSE](LICENSE).
 
 **Merry Christmas! 🎅**
 
-If you find this project interesting, feel free to give it a Star ⭐, or Fork it and change it to your favorite color!
+</div>
