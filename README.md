@@ -6,7 +6,6 @@
 
 ![Three.js](https://img.shields.io/badge/three.js-r160-000000?style=flat-square&logo=three.js&logoColor=white)
 ![MediaPipe](https://img.shields.io/badge/MediaPipe-hand%20tracking-00897b?style=flat-square)
-![License](https://img.shields.io/badge/license-MIT-blue?style=flat-square)
 
 <img src="assets/og-image.png" alt="Grand Luxury Tree" width="820">
 
@@ -53,7 +52,7 @@ Camera access is optional. If the camera or gesture model is unavailable, mouse 
 ["photo-01.jpg", "photo-02.jpg", "photo-03.png"]
 ```
 
-You can copy `images/manifest.example.json` and edit it. The `images/` directory is ignored by Git so private photos are not committed.
+You can copy `images/manifest.example.json` and edit it. Photos in `images/` are published with the project, so only use images you are allowed to share publicly.
 
 ## Run Locally
 
@@ -102,10 +101,6 @@ js/
   utils.js          Utility functions and generated textures
 images/             Optional local photos
 ```
-
-## License
-
-MIT — see [LICENSE](LICENSE).
 
 **Merry Christmas! 🎅**
 

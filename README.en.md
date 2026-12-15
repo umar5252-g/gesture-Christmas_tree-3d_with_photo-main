@@ -6,7 +6,6 @@
 
 [![Three.js](https://img.shields.io/badge/three.js-r160-000000?style=flat-square&logo=three.js&logoColor=white)](https://threejs.org/)
 [![MediaPipe](https://img.shields.io/badge/MediaPipe-hand%20tracking-00897b?style=flat-square)](https://developers.google.com/mediapipe)
-[![License](https://img.shields.io/badge/license-MIT-blue?style=flat-square)](LICENSE)
 
 <img src="assets/og-image.png" alt="Grand Luxury Tree" width="820">
 
@@ -77,7 +76,7 @@ Put your photos in `images/`, then list the filenames in `images/manifest.json`:
 
 Copy `images/manifest.example.json` as a starting point. If the file doesn't exist the app quietly falls back to sample images.
 
-> `images/` is gitignored, so your personal photos won't be committed by accident.
+> Photos placed in `images/` are published with the project, so only use images you are allowed to share publicly.
 
 ## 🚀 Run locally
 
